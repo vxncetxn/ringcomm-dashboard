@@ -16,7 +16,7 @@
     "react-image-lightbox": "^5.1.1",
     "react-netlify-identity": "^0.2.3",
     "react-query": "^1.0.2",
-    "react-scripts": "3.3.0",
+    "react-scripts": "5.0.1",
     "react-transition-group": "^4.3.0",
     "styled-components": "^5.0.0",
     "typeface-montserrat": "0.0.75"
